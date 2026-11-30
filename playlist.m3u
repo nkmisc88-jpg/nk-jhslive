@@ -1,2 +1,1546 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/epg.xml"
-# Playlist Last Updated: 2026-11-30 02:17:44
+# Playlist Last Updated: 2026-11-30 12:29:13
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/80/18/300002_1754934453417_l_medium.jpg",B4U Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/17/63/Aastha_1570454431609_tv.jpg",Aastha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aastha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/30/10/300003_1754934493448_l_medium.jpg",B4U Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/28b8bef7e39548d0ab6ab86d4bbb5e88/version/0",DD National
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/DD_National/hls_fta/DD_National.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/70/88/Sanskar_1574671350122_tv.jpg",Sanskar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sanskar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/30/71/DDNews_1574777483286_tv.jpg",DD News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/23/60/300001_1753177482990_l_medium.jpg",ABP News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ABP_News_India_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/71/30/IndiaTV_1570456017012_tv.jpg",India TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0",Music India
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/hls_fta/Music_India.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/17/8/DDSports_1579505057008_tv.jpg",DD Sports
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Sports_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/27/92/300017_1776678849713_l_medium.jpg",AL Jazeera
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/AL_Jazeera_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/59/58/300014_1749020250486_p_medium.jpg",Dharma Sandesh
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Arihant_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/77/6/300018_1621491068032_p_medium.jpg",News X
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_X_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/79/50/dw_1574773486543_tv.jpg",dw
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/dw_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/10/30/Jaihindtv_1574668902606_tv.jpg",Jaihind tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jaihind_tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/28/0/300020_1620976170912_p_medium.jpg",India news
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_news_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9c50bb3d0a9341a1a631f1423591afef/version/0",News Nation
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/News_Nation/hls_fta/News_Nation.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/32/92/News24_1580292444285_tv.jpg",News 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/31/29/MhOneNews_1574670299165_tv.jpg",Mh One News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mh_One_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/68/18/IBC-24_1574668456908_tv.jpg",IBC 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/IBC24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/4/51/IndiaNewsRajasthan_1574668629628_tv.jpg",India News Rajasthan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_News_Rajasthan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/75/64/300027_1621491309553_p_medium.jpg",India News MP
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_News_MP_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/97/64/IndiaNewsHaryana_1574668514796_tv.jpg",India News Haryana
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_News_Haryana_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/35/72/Sudarshan_1579505112284_tv.jpg",Sudarshan News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sudarshan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/89/50/ChardiklaTimeTV_1574667809339_tv.jpg",Chardikla Time TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Chardikla_Time_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/66/61/IndiaNewsUP_1574668677350_tv.jpg",India News UP UK
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_News_UP_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/60/81/SadhnaNewsPlus_1574671204213_tv.jpg",Sadhna News Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sadhna_News_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/599cdaeda82a49bda2daf6f649eb2065/version/0",Sansad TV SD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_SD/dash_fta/Sansad_TV_SD.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f6ace40e05bd435184b232ca5d67fc62/version/0",Sansad TV HD
+https://nk-jhslive.vercel.app/play?url=https://d2o8pibksxtln6.cloudfront.net/live/media/Sansad_TV_HD/hls_fta/Sansad_TV_HD.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/6/58/DDMadhyaPradesh_1574667985250_tv.jpg",DD Madhya Pradesh
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Madhya_Pradesh_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/97/23/DDRajasthan(Jaipur)_1574668063588_tv.jpg",DD Rajasthan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Rajasthan_Jaipur_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/98/23/DDIndia_1574667946262_tv.jpg",DD India
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_India_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/76/60/DDBihar_1574667887691_tv.jpg",DD Bihar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Bihar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bab798478e714be3a5ae861fc04606f0/version/0",9X Jalwa
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jalwa/hls_fta/9X_Jalwa.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/66/66/KaumudyTV_1574670054164_tv.jpg",Kaumudy
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kaumudy_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/40/72/DDbharati_1574667855475_tv.jpg",DD bharati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_bharati_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/54/16/DDKisan_1579504993599_tv.jpg",DD Kisan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Kisan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/31/44/E24_1570454462797_tv.jpg",E24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/E_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/1/33/Sadhna_1574671241770_tv.jpg",Sadhna TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sadhna_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/0/67/AasthaBhajan_1574669835807_tv.jpg",Aastha Bhajan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aastha_Bhajan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/59/80/JinvaniTV_1574670528543_tv.jpg",Jinvani Channel
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jinvani_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/4/53/IshwarTV_1574670480782_tv.jpg",Ishwar TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Ishwar_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/20/11/SatsangTV_1574671424069_tv.jpg",Satsang TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Satsang_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/90/49/Parastv_1574670936833_tv.jpg",Paras tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Paras_tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/68/41/Dishatv_1574772809662_tv.jpg",Disha tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Disha_tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/33/34/Nambikkai_1574670709060_tv.jpg",Nambikkai
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nambikkai_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/24/61/ChannelWin_1574669983989_tv.jpg",Channel Win
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Channel_Win_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/94/59/mh1Shraddha_1574670653179_tv.jpg",mh1 Shraddha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/mh1_Shraddha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/89/69/Shalom_1574671392082_tv.jpg",SHALOM TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Shalom_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/5/34/SubhavarthaTV_1574672176513_tv.jpg",Subhavaartha TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Subhavartha_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/66/46/300061_1753182930887_l_medium.jpg",TV9 Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV9_Karnataka_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/44/28/300057_1753177408768_l_medium.jpg",ABP Majha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ABP_Majha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/93/94/Rang_1574671006640_tv.jpg",Rang
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Rang_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/0/96/MBC_1574670627935_tv.jpg",MBC
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MBC_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/36/23/300066_1711448892420_p_medium.jpg",Sakshi tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sakshi_tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/24/53/DY365_1574670317025_tv.jpg",DY 365
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DY_365_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/imagespublic/10/49/FlowerTV_1574670355976_tv.jpg",Flower TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Flower_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1da89d8c25f0491e8ed1a9c1d0b716fb/version/0",9X Jhakaas
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/18981b21fabf41f9832523ad441963f8/version/0",9XM
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8
+#EXTINF:-1 group-title="STREAMLIVE" tvg-logo="https://img.media.jio.com/tvpimages/42/76/300073_1753177320946_l_medium.jpg",ABP Asmita
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ABP_Asmita_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/56/95/PolimerNews_1574670851302_tv.jpg",Polimer News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Polimer_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/36/41/SathiyamTV_1574671354916_tv.jpg",Sathiyam TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sathiyam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/41/37/300091_1754938064478_l_medium.jpg",News7 Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News7_Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/4/45/PuthiyaThalimurai_1574695054999_tv.jpg",Puthiya Thalaimurai
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Puthiya_Thalimurai_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/83/31/MakkalTV_1574693726914_tv.jpg",Makkal TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Makkal_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/44/73/PolimerTV_1574694249522_tv.jpg",Polimer TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Polimer_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/18/31/DD5Podhigai_1574692186933_tv.jpg",DD5 Podhigai
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD5_Podhigai_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/62/14/VasanthTV_1574695444198_tv.jpg",Vasanth TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vasanth_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/48/28/MalaiMurasu_1574668315897_tv.jpg",Malaimurasu Seithigal
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Malaimurasu_Seithigal_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/72/24/300151_1780891836920_l_medium.jpg",Thanthi TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Thanthi_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/18/4/VendharTV_1574669540529_tv.jpg",Vendhar TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vendhar_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/92/50/KalaignarTV_1574668115294_tv.jpg",Kalaignar TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kalaignar_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/44/47/KalaignarSeithigal_1574668080456_tv.jpg",Kalaignar Seithigal
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kalaignar_Seithigal__BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/47/4/300279_1753197188026_l_medium.jpg",News18 Tamil Nadu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18TamilNadu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/13/26/300313_1768297744426_l_medium.jpg",Zee Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/40/61/NewsJ_1598533924312_tv.jpg",News J
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_J_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/82/41/301018_1616754717241_p_medium.jpg",Madha TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Madha_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/78/19/301116_1754453913528_l_medium.jpg",Tunes 6
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tunes_6_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/35/90/301141_1648464494875_p_medium.jpg",TravelXP Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Travel_XP_Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/23/73/301155_1643713853358_p_medium.jpg",Colors Tamil HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsTamilHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/67/31/301178_1644235509864_p_medium.jpg",Puthu Yugam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Puthu_Yugam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/72/8/301190_1645624697123_p_medium.jpg",Raj TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/57/91/301192_1645625073577_p_medium.jpg",Raj News 24x7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_News_24x7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/11/19/301189_1645624545844_p_medium.jpg",Raj Digital Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_Digital_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/39/94/301191_1645624906355_p_medium.jpg",Raj Musix
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_Musix_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/42/59/301223_1649944081630_p_medium.jpg",Peppers TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Peppers_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/37/13/301357_1679823488279_p_medium.jpg",SVBC3
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SVBC3_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/41/74/301358_1679825032646_p_medium.jpg",SVBC4
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SVBC4_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/79/60/301367_1680015871387_p_medium.jpg",M Nadu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/mnadu/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/56/92/301381_1683102293303_p_medium.jpg",Sai TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SaiTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/66/19/301394_1684327508127_p_medium.jpg",Vaanavil TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vaanavil_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/81/79/301464_1687542675107_p_medium.jpg",Moon TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Moon_Tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/3/50/301473_1687780580149_p_medium.jpg",SVBC 2
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SVBC2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/33/85/301474_1688124594385_p_medium.jpg",News Tamil 24x7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_Tamil_24x7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/59/53/301488_1754936687214_l_medium.jpg",Jothi TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jothi_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/36/39/301586_1703068637809_p_medium.jpg",D Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Discovery_Channel_Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/30/33/301636_1754938765092_l_medium.jpg",Tamilan Television
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tamilan_Television_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/23/10/301654_1754938830430_l_medium.jpg",Velicham TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Velicham_Tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/5/69/301693_1714400287464_p_medium.jpg",MK Six
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MK_Six_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/94/69/301724_1717607368284_p_medium.jpg",Madhimugam TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Madhimugam_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/31/67/301719_1717061593126_p_medium.jpg",Tamil Janam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Janam_Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/46/65/301742_1725963057741_p_medium.jpg",Thanti One
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Thanti_One_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/imagespublic/87/59/301851_1728406442175_p_medium.jpg",Win TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Win_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/74/78/301887_1732644337084_p_medium.jpg",Jaya TV HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jaya_TV_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/2/59/301888_1732644602901_p_medium.jpg",Jaya Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jaya_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/95/92/301889_1732644800945_p_medium.jpg",Jaya Max
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jaya_Max_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/58/39/301890_1732644998066_p_medium.jpg",J Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/J_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/88/75/301895_1732843968897_p_medium.jpg",Tamil Naaptol
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tamil_Naaptol_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/63/2/301933_1739338584997_p_medium.jpg",Angel TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Angel_TV_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/69/73/301995_1753199516930_l_medium.jpg",Star Sports 1 Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/80/33/302059_1753185673332_l_medium.jpg",OM TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/OM_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/33/63/301997_1753204387647_l_medium.jpg",Vijay Super
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/41/51/302085_1753204417273_l_medium.jpg",Star Vijay HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Vijay_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/1/40/302093_1753203139442_l_medium.jpg",Star Vijay
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Vijay_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/15/60/302095_1753203027479_l_medium.jpg",Vijay Super HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/35/14/302111_1753203108690_l_medium.jpg",Vijay Takkar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Takkar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1753202206969_l_medium.jpg",Star Sports 2 Tamil HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1753202506698_l_medium.jpg",Star Sports 1 Tamil HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TAMIL" tvg-logo="https://img.media.jio.com/tvpimages/8/61/302147_1752577835795_l_medium.jpg",Sri Naga Sai Mandir
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sri_Naga_Sai_Mandir_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/58/36/301543_1696231655315_p_medium.jpg",Colors HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/73/77/300210_1752672874647_l_medium.jpg",History TV18 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/History_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/1/19/300351_1765975816671_l_medium.jpg",Zee Talkies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/65/42/301971_1753202659811_l_medium.jpg",Star Gold HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/3/93/301140_1707144970825_p_medium.jpg",TravelXP HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Travel_XP_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2316f5734094e8486486d6911fe6560/version/0",Zee Cinema HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0",ZEE TV HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/29/72/301036_1786690657965_l_medium.jpg",Aaj Tak
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aaj_Tak_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/64/6/301117_1753183192593_l_medium.jpg",Asianet News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/6/19/300207_1774721887899_l_medium.jpg",CNBC Awaaz
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNBCAwaaz_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/53/78/301664_1710426634380_p_medium.jpg",CNN
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNN_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/48/23/301547_1734522086972_p_medium.jpg",Colors Gujarati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsGujarati_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/81f431adc0714cff84be95b33d9b1b83/version/0",ET Now
+https://nk-jhslive.vercel.app/play?url=https://d2o8pibksxtln6.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/87/77/301055_1768105813705_l_medium.jpg",News18 Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18Lokmat_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/12/95/301316_1669727469994_p_medium.jpg",MTV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/42/33/301049_1625144309579_p_medium.jpg",NDTV India
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NDTV_India_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/12/81/301050_1702557918410_p_medium.jpg",NDTV Profit
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NDTV_Profit_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/50/8/301797_1725603118964_p_medium.jpg",Colors Rishtey
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsRishtey_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/13/28/301972_1753203983323_l_medium.jpg",Star Jalsha HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Jalsha_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/32/30/302091_1753204308282_l_medium.jpg",Star Pravah HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ff9991eb1ad44ddca1df937a771c583d/version/0",Times Now
+https://nk-jhslive.vercel.app/play?url=https://d2o8pibksxtln6.cloudfront.net/live/media/Times_Now/dash/Times_Now.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/5/61/PMeVidya01_1602344646386_tv.jpg",PM e Vidya 01
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/79/38/301660_1710259908690_p_medium.jpg",Swayam Prabha 19
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_19_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/3/31/PMeVidya02_1602344675922_tv.jpg",PM e Vidya 02
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/52/38/SwayamPrabha20_1602345700568_tv.jpg",Swayam Prabha 20
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_20_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/76/62/PMeVidya07_1602344887754_tv.jpg",PM e Vidya 07
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/79/58/PMeVidya03_1602344711947_tv.jpg",PM e Vidya 03
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_3_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/23/38/PMeVidya04_1602344765122_tv.jpg",PM e Vidya 04
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_4_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/29/20/PMeVidya05_1602344792397_tv.jpg",PM e Vidya 05
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_5_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/12/94/PMeVidya06_1602344848315_tv.jpg",PM e Vidya 06
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_6_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/92/36/PMeVidya08_1602344928593_tv.jpg",PM e Vidya 08
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_8_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/15/81/PMeVidya09_1602344959584_tv.jpg",PM e Vidya 09
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_9_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/imagespublic/76/31/PMeVidya10_1602344987883_tv.jpg",PM e Vidya 10
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_10_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/938610751fea47dbbaa97beae47fdc12/version/0",Wion
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://img.media.jio.com/tvpimages/36/74/300346_1768298487528_l_medium.jpg",Zee Cinemalu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4c0723e870914be8b9e77207a96227cd/version/0",Zee Yuva
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Yuva/dash/Zee_Yuva.mpd
+#EXTINF:-1 group-title="JIO STB2" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0",Zee Anmol Cinema
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fa440859759342b48006f01bf79df2b6/version/0",Zee Anmol
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0",Zee Action
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ebd2edebccb641a58ae57956dd4ccfb8/version/0",Sangeet Bangla
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Sangeet_Bangla/hls_fta/Sangeet_Bangla.m3u8
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/087a098c826c480796c1e9ac0ade0d82/version/0",Zee News
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/032d38ed29b54e51a6e0575bd9e0d837/version/0",Sangeet Bhojpuri
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Sangeet_Bhojpuri/hls_fta/Sangeet_Bhojpuri.m3u8
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0",DD Bharti
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/hls_fta/DD_Bharti.m3u8
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a924cd82e1d44b9cad4a6f62daee5126/version/0",Fakt Marathi
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Fakt_Marathi/hls_fta/Fakt_Marathi.m3u8
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4250427f57894b2c904cdd96bbd418ac/version/0",Zee 24 GHANTA
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/2481ada1cd354fe3a5b6abed499a2191/version/0",9X Tashan
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Tashan/hls_fta/9X_Tashan.m3u8
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f84de3464c0a4609ac222605bd3b3bfe/version/0",Zoom
+https://nk-jhslive.vercel.app/play?url=https://d2o8pibksxtln6.cloudfront.net/live/media/Zoom/dash/Zoom.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8afbf5d35d83410e9ee9597d9645d3be/version/0",Zee Talkies HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8ec419e798e644fca91ae4e11f182a1c/version/0",Zing
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c86007cd6db744eeb8b6f8431e4f363a/version/0",Zee Sarthak
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",Zee Bollywood
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/75364a7b9f09477b9ee80016a6440b6b/version/0",&Pictures HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6ce923e690114400bcdc43ea7a3b27be/version/0",&Tv HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9d03463ae16544f2b87dd2e173b22685/version/0",Zee Marathi HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0",Zee Bangla HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97ff8066a4d945d0ad72764a1f58762b/version/0",Zee Classic
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0",Big Magic
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0",Unite8 Sports 2 HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0",Anmol Cinema 2
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0",Unite8 Sports 1 HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bb424c74bfd54392a86b4a343996b6d5/version/0",Zee Biskope
+https://nk-jhslive.vercel.app/play?url=https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a33211ad359a4cba8b23144e4081ff68/version/0",Zee Cinemalu HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinemalu_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/600751eb0b714c9992c92d8bfc78e814/version/0",ZEE PUNJABI
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3e8e7c08dedc48ee9ed67fc0bc4ecf76/version/0",Zee Telugu HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/dash/ZEE_Telugu_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/37b5fbe79db34171a1873cf889458149/version/0",Zee Kannada HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f508a6918aac461382774c4a34f50c30/version/0",Zee Bangla Sonar
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cb2d529482614186a8ba29d47346902b/version/0",Zee Keralam HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0",Zee Thirai
+https://nk-jhslive.vercel.app/play?url=https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0",Zee Power
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",Zee Zest
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
+#EXTINF:-1 group-title="ZEE5" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5c9c11bbbda849479e58f8759e1fc4d5/version/0",Zee Tamil HD
+https://nk-jhslive.vercel.app/play?url=https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/tvpimages/97/2/300156_1752854414598_l_medium.jpg",Mazhavil Manorama HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mazavali_Manorama_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/tvpimages/26/73/304073_1765355358718_l_medium.jpg",Animal Planet HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/AnimalPlanetHDHin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/tvpimages/93/19/304065_1764845467778_l_medium.jpg",Investigation Discovery HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/IDHDHindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/tvpimages/7/75/304059_1764844897116_l_medium.jpg",Cartoon Network HD+
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNHDHindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/imagespublic/66/49/301484_1689783674991_p_medium.jpg",Public Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Public_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/imagespublic/75/60/AmritaTV_1574692050574_tv.jpg",Amrita TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Amrita_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/imagespublic/26/35/KairaliTV_1574693221565_tv.jpg",Kairali TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kairali_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/imagespublic/60/81/301207_1646912578155_p_medium.jpg",Shemaroo TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Shemaroo_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/imagespublic/27/39/301585_1707144330052_p_medium.jpg",Cartoon Network
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNHindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/imagespublic/22/35/301584_1707144669257_p_medium.jpg",Pogo
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Pogo_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/tvpimages/60/63/304070_1765355334667_l_medium.jpg",Discovery Science
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryScienceHin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NELEN" tvg-logo="https://img.media.jio.com/tvpimages/15/95/304061_1764845030273_l_medium.jpg",Discovery Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryTam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/31/97/300258_1753198241206_l_medium.jpg",Sony Sports Ten 5 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen5HDSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/5/8/300256_1753198281835_l_medium.jpg",Sony Sports Ten 1 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/80/22/300263_1753198529720_l_medium.jpg",Sony Aath
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyAATH_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/3/37/300267_1753198029802_l_medium.jpg",Sony SAB HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySAB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/1/58/300255_1758886957880_l_medium.jpg",Sony Sports Ten 3 Hindi HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/imagespublic/40/88/300266_1666878589057_p_medium.jpg",Sony Entertainment Television HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SETHDSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/27/1/300268_1753198502966_l_medium.jpg",Sony PAL
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyPAL_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/94/91/300273_1753198175927_l_medium.jpg",Sony Sports Ten 2 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/75/37/300269_1753198012625_l_medium.jpg",Sony WAH
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_Wah_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/3/1/300277_1753198063650_l_medium.jpg",Sony MAX HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_Max_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/20/34/300275_1753198478530_l_medium.jpg",Sony Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyMarathi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/20/59/300270_1753198448010_l_medium.jpg",Sony YAY
+https://nk-jhslive.vercel.app/play?url=https://gec-007-jc.slivcdn.com/HLS/baabce49-6609-4dd5-b50b-b8afae74bd06/lives_show_yay_paap_o_meter_s21_ep29A_Dog_Hater_20231031T053600.m3u8?contentId=1000251723&cpCustomerId=1556784499&deviceId=deviceId&partner=jiotvvod&partnerId=1556784491&platform=ANDROID_PHONE&user-agent=jiotv&sku_name=Free&__hdnea__=st=1796040301~exp=1796040421~acl=/HLS/baabce49-6609-4dd5-b50b-b8afae74bd06/*~hmac=0d3dee7527e81282e013079246df4a6ab48441f04db04e480d4a2c3d84916000
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/imagespublic/81/86/301559_1697790594048_p_medium.jpg",Sony MAX 2
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_MAX2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/69/98/301739_1758886924465_l_medium.jpg",Sony Sports Ten 4 Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/21/10/304240_1787558465564_l_medium.jpg",Sony Sports Ten 4 Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/40/55/304243_1787562153071_l_medium.jpg",Sony PIX HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyPIX_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/37/57/304244_1787562499850_l_medium.jpg",Sony MAX1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyMAX1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/88/41/304241_1787558888185_l_medium.jpg",Sony Sports Ten 4 Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/70/82/304242_1787560791747_l_medium.jpg",Sony BBC Earth HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SonyBBCEarthHin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SONY SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/69/33/304281_1792404596957_l_medium.jpg",Sony Vizha
+https://nk-jhslive.vercel.app/play?url=https://gec-007-jc.slivcdn.com/HLS/013fc7be07e4400db6765b0183025a65/1795762797/baseline-std-v4/lives_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_30_SONYLIV_IND_R1MXF_tam_baseline-800300010.m3u8?contentId=1090556709&cpCustomerId=1556784499&deviceId=deviceId&partner=jiotvvod&partnerId=1556784491&platform=ANDROID_PHONE&user-agent=jiotv&sku_name=Free&__hdnea__=st=1796040536~exp=1796040656~acl=/HLS/013fc7be07e4400db6765b0183025a65/1795762797/baseline-std-v4/*~hmac=ecd8ece4d70387b6a957f1e938258264d0d902977160f944d4a438c86d4ad428
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/imagespublic/51/6/301001_1639463614029_p_medium.jpg",JioGames HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jio_Esports_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/56/36/301229_1760688472627_l_medium.jpg",Star Sports 2 Hindi HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/88/40/301246_1760689454012_l_medium.jpg",Star Sports Khel
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/imagespublic/3/95/301482_1688793360573_p_medium.jpg",Brave TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Brave_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/imagespublic/5/33/301505_1690829108752_p_medium.jpg",Red Bull TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Red_Bull_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/31/7/301589_1764577915153_l_medium.jpg",Eurosport
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Dsports_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/16/0/301591_1764577876137_l_medium.jpg",Eurosport HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Dsports_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/imagespublic/34/8/301665_1710525756633_p_medium.jpg",Lancs TV HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Lancs_TV_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/53/83/301858_1754651495575_l_medium.jpg",All Women's Sports Network
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/AWSN_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/55/55/301903_1733472789938_p_medium.jpg",Penta TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Penta_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/68/55/301951_1753197230684_l_medium.jpg",Pickleball Now
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Pickleball_Now_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/5/6/301982_1760005838319_l_medium.jpg",Star Sports 1 Hindi HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1749665662917_p.jpg",Star Sports 1 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/41/51/301983_1753189521352_l_medium.jpg",Star Sports 2 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/98/48/301989_1749664474734_p.jpg",Star Sports Select 2
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/11/37/301993_1753188279062_l_medium.jpg",Star Sports 2 Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/13/82/301994_1753199405995_l_medium.jpg",Star Sports Select 1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/13/81/302112_1753186300125_l_medium.jpg",Star Sports 1 Hindi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/96/65/302113_1753203780129_l_medium.jpg",Star Sports Select 1 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1763719749756_l_medium.jpg",Star Sports Select 2 HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/11/30/302116_1753202248468_l_medium.jpg",Star Sports 2
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/56/92/302115_1753188404703_l_medium.jpg",Star Sports 1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1753186009563_l_medium.jpg",Star Sports 3
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/13/91/302118_1753188135280_l_medium.jpg",Star Sports 1 Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1753185947631_l_medium.jpg",Star Sports 2 Telugu HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/26/67/302119_1753202587563_l_medium.jpg",Star Sports 1 Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/57/17/302124_1760690003311_l_medium.jpg",Star Sports 2 Hindi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1753189675445_l_medium.jpg",Star Sports 1 Telugu HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/63/39/304029_1759237887443_l_medium.jpg",Star Sports 2 Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/28/30/304030_1759239180896_l_medium.jpg",Star Sports 2 Tamil
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/48/86/304146_1775801863594_l_medium.jpg",UIPM Pentathlon World Cup
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/UIPMPentathlonWC_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/17/81/304182_1778308740711_l_medium.jpg",FIA TCR World Tour
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/FIATCRWorldTour_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/86/24/304200_1780303652080_l_medium.jpg",Padel Time TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PadeltimeTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.media.jio.com/tvpimages/76/79/304258_1788636230060_l_medium.jpg",Icarus Sports
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/IcarusSports_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="OTT" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/820266481329dbc81c4adb92e839b33c18019c25c7416f324490d7d1e19df14d.jpg",Jailer 2
+https://nk-jhslive.vercel.app/play?url=https://absibd4qaai2aaayl2jjajx63njxd.ta.mid-pop-vod-dash.main.amazon.pv-cdn.net/dm/3$0CiEIAhoFZW5fVVMgJTABUgaAwAKB8AN6A4C4F4IBAQGIAQIYAQ/ww_zaz/e355/6e87/efa5/4462-b392-3cdacded1077/054ae161-8ac6-4d1f-a7b1-493a2e553cbb_corrected.mpd
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/o9wklgPU.jpg",Sir
+https://nk-jhslive.vercel.app/play?url=https://d2dheru3ra32vv.cloudfront.net/I3vCIfKsTs6zrdvc/wufD0QZFEAJu1nPC/Stereo.m3u8
+#EXTINF:-1 group-title="PRIME VIDEO" tvg-logo="https://m.media-amazon.com/images/I/71g5eWgEdLL.jpg",NBA TV International: WNBL Full Court
+https://nk-jhslive.vercel.app/play?url=https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/kx7abkoz8y/out/v1/cb43624f6eb9424c9bfdd60ceea06549/cenc.mpd
+#EXTINF:-1 group-title="PRIME VIDEO" tvg-logo="https://m.media-amazon.com/images/I/A1ilv50jNEL.jpg",FanCode 2: Stay Tuned Slate
+https://nk-jhslive.vercel.app/play?url=https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#EXTINF:-1 group-title="PRIME VIDEO" tvg-logo="https://m.media-amazon.com/images/S/combee-overridden-images/a/f/2/af2d50809ff4ab0809181077acd7d4e6.jpg",FanCode 1: Sydney Sixers vs Perth Scorchers
+https://nk-jhslive.vercel.app/play?url=https://abn7ylpaaaaaaaame77ehqq2geew7.ta.bia-cf.live.pv-cdn.net/bom-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/46/82/VTVGujarati_1574671614288_tv.jpg",VTV News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/VTV_Gujarati_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/83/24/GSTV_1574670412138_tv.jpg",GS TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/GS_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/24/29/RajNewsMalayalam_1574671092521_tv.jpg",Raj News Malayalam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_News_Malayalam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/44/73/NorthEastLive_1574670911970_tv.jpg",North East Live
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/North_East_Live_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/49/83/RajNewsKannada_1574671067821_tv.jpg",Raj News Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_News_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/10/0/NTV_1574694185281_tv.jpg",NTV Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/44/61/HMTV_1574670435424_tv.jpg",HM TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/HM_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/18/25/RajNewsTelugu_1574671122921_tv.jpg",Raj News Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_News_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/tvpimages/54/1/300083_1752854571449_l_medium.jpg",Manorama News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Manorama_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/80/71/TNews_1574671498628_tv.jpg",T News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/T_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/70/85/ABNAndhraJyothi_1574669880407_tv.jpg",ABN Andhra Jyothy
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ABN_Andhra_Jyothi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/77/84/NewsTimeTV_1590503636649_tv.jpg",News Time TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_Time_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/tvpimages/15/31/300090_1753177100293_l_medium.jpg",ABP Ananda
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ABP_Ananda_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/61/54/SaamTv_1574695258106_tv.jpg",Saam Tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SAAMTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/48/70/KanakNews_1574693409640_tv.jpg",Kanak News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kanak_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/38/31/KairaliNews_1574693279602_tv.jpg",Kairali News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kairali_People_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/82/54/ChannelNewsAsiaInternational_1574691538176_tv.jpg",Channel News Asia
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Channel_News_Asia_International_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/26/21/V6News_1574692772628_tv.jpg",V6 News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/V6_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/6/74/KashishNews_1574692195935_tv.jpg",Kashish News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kashish_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/tvpimages/89/24/300132_1754938272902_l_medium.jpg",Public TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Public_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/77/0/MathrubhumiNews_1574692279576_tv.jpg",Mathrubhumi News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mathrubhumi_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/tvpimages/84/98/300135_1776678967764_l_medium.jpg",Kalinga TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kalinga_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/88/72/SandeshNews_1574668820001_tv.jpg",Sandesh News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sandesh_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/93/74/CVRNews_1574666809140_tv.jpg",CVR News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CVR_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/tvpimages/82/14/300133_1753886126777_l_medium.jpg",Prameya News 7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prameya_News_7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/75/73/IndiaVoice_1574669573728_tv.jpg",India Voice
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_Voice_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/33/31/INews_1574691889631_tv.jpg",i News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/I_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/80/60/NewsStateUKUP_1574668434399_tv.jpg",News State UP Uttarakhand
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_State_UK_UP_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/76/74/SamacharPlus_1574668741388_tv.jpg",Samachar Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Samachar_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="NEWS" tvg-logo="https://img.media.jio.com/imagespublic/12/14/GulistanNews_1574667648457_tv.jpg",Gulistan News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gulistan_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/71/84/OscarMovies_1574668465550_tv.jpg",Oscar Movies Bhojpuri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Oscar_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/57/61/300309_1753870628536_l_medium.jpg",Anmol Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/64/80/300310_1753869347739_l_medium.jpg",Zee Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/47/48/300315_1753869579828_l_medium.jpg",&Pictures
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/57/69/300322_1768298093901_l_medium.jpg",&xplor HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/30/22/300488_1757404125446_l_medium.jpg",Zee Power HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/46/22/PTCPunjabiGold_1604380662467_tv.jpg",PTC Punjabi Gold
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PTC_Punjabi_Gold_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/26/56/301024_1619522311288_p_medium.jpg",Colors Cineplex Bollywood
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsCineplexBollywood_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/69/41/301208_1647085337076_p_medium.jpg",Sidharth Gold
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sidharth_Gold_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/22/75/301206_1646912412048_p_medium.jpg",Shemaroo Marathi Bana
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Shemaroo_MarathiBana_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/18/44/301383_1683103760967_p_medium.jpg",Colors Gujarati Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Gujarati_Cinema_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/2/73/301385_1701154305411_p_medium.jpg",Colors Cineplex HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsCineplexHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/35/90/301382_1683103578691_p_medium.jpg",Colors Kannada Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsKannadaCinema_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/60/76/301384_1683104124385_p_medium.jpg",Colors Cineplex Superhits
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/66/94/301386_1683104564020_p_medium.jpg",Colors Bangla Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Bangla_Cinema_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/50/90/301408_1754934414372_l_medium.jpg",B4U Kadak
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/36/33/301409_1754934379274_l_medium.jpg",B4U Bhojpuri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/B4U_Bhojpuri_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/2/63/301422_1685008804953_p_medium.jpg",Pitaara Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Pitaara_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/34/19/301512_1754938730328_l_medium.jpg",Tabbar Hits
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tabbar_Hits_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/77/40/301694_1753177924576_l_medium.jpg",ETV Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Cinema_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/51/63/301703_1753177812682_l_medium.jpg",ETV Cinema HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Cinema_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/imagespublic/45/20/301765_1721227984167_p_medium.jpg",Shemaroo Bollywood
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/83/7/301865_1766571696261_l_medium.jpg",Lionsgate Play
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Lionsgate_Play_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/42/92/301959_1744189047637_p_medium.jpg",Pocket Films
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/84/38/301978_1749652833210_p.jpg",Star Maa Movies HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/34/22/301977_1753187221287_l_medium.jpg",Asianet Movies HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/57/79/301980_1753202723218_l_medium.jpg",Star Movies HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/StarMoviesHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/39/9/301985_1749652882955_p.jpg",Star Maa Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/30/15/301990_1753204236920_l_medium.jpg",Star Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/79/1/301984_1753202770200_l_medium.jpg",Star Movies Select HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/90/90/301988_1753204122722_l_medium.jpg",Star Gold Select HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/58/46/301992_1753203394938_l_medium.jpg",Jalsha Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jalsha_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/59/51/302000_1753204344377_l_medium.jpg",Star Utsav Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Utsav_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/92/8/302001_1753187715027_l_medium.jpg",Star Maa Gold
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/87/52/302077_1753204066231_l_medium.jpg",Star Gold 2
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/81/53/302078_1753204172927_l_medium.jpg",Star Gold Select
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/82/94/302081_1753202837574_l_medium.jpg",Star Suvarna Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/11/79/302083_1753198668864_l_medium.jpg",Star Gold
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/48/78/302094_1753185803053_l_medium.jpg",Star Pravah Pictures HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/92/42/302096_1749652322338_p_medium.jpg",Jalsha Movies HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jalsa_Movies_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://img.media.jio.com/tvpimages/47/31/302099_1753203207304_l_medium.jpg",Asianet Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/76/23/Ramdhenu_1574671173910_tv.jpg",Ramdhenu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Ramdhenu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/16/51/SangeetMarathi_1574695340752_tv.jpg",Sangeet Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sangeet_Marathi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/42/8/RajMusicTelugu_1574695126549_tv.jpg",Raj Musix Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_Music_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/50/31/RajMusicMalayalam_1574695091243_tv.jpg",Raj Musix Malayalam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_Music_Malayalam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/22/88/300128_1754938244392_l_medium.jpg",Public Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Public_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/9/60/KappaTV_1574668174669_tv.jpg",Kappa TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kappa_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/35/46/PTCChakDe_1574668599455_tv.jpg",PTC Chak De
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PTC_Chak_De_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/29/51/301096_1754932090564_l_medium.jpg",7X Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/7X_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/14/80/301173_1643920709938_p_medium.jpg",Raj Music Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_Music_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/49/77/301240_1650270907011_p_medium.jpg",Balle Balle TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Balle_Balle_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/66/53/301239_1650270677895_p_medium.jpg",Insync
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Insync_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/53/3/301287_1660888169836_p_medium.jpg",Merchant Records
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Merchant_Records_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/85/33/301319_1673262322400_p_medium.jpg",Desi Music Station
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Desi_Music_Station_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/35/12/301435_1685466788548_p_medium.jpg",Ghaint Punjab
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Ghaint_Punjab_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/87/54/301439_1686140189653_p_medium.jpg",Sikh Ratnavali
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/89/72/301434_1784902414258_l_medium.jpg",YRF Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/YRF_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/80/49/301436_1685467060919_p_medium.jpg",Saga Music Haryanvi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Saga_Music_Haryanvi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/93/60/301437_1685467620757_p_medium.jpg",Saga Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Saga_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/44/63/301444_1686244400428_p_medium.jpg",mh1 (Music)
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/mh1_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/80/54/301548_1753255936108_l_medium.jpg",MTV HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MTV_HD_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/90/51/301607_1705348467236_p_medium.jpg",Oye Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Oye_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/71/80/301609_1754938300247_l_medium.jpg",Punjabi Hits
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Punjabi_Hits_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/47/54/301652_1754936100930_l_medium.jpg",Dhoom Music Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Dhoom_Music_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/47/30/301695_1787769113861_l_medium.jpg",ETV Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Abhiruchi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/90/31/301726_1717607684670_p_medium.jpg",PTC Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PTC_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/36/1/301764_1721227873898_p_medium.jpg",Shemaroo Filmy Gaane
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/imagespublic/15/37/301867_1729616527749_p_medium.jpg",Only Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Only_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/80/40/301996_1753183283266_l_medium.jpg",Star Maa Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/34/37/302066_1754938895451_l_medium.jpg",ZenLIFE by Stingray
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/zenlife-zen001-seoul/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/87/7/302065_1754938627266_l_medium.jpg",Stingray Naturescape
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/naturescape-a003s-dhaka/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/39/96/302067_1754936331685_l_medium.jpg",Holidaycapes by Stingray
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/holidayscapes-hol001ads_hol001-tokyo/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/74/43/302070_1748588176126_p_medium.jpg",Stingray Djazz
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/djazz-djaads-dhaka/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/70/77/302069_1754938372616_l_medium.jpg",Qello Concerts by Stingray
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/qello-qello001-dhaka/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/30/45/302068_1754936766412_l_medium.jpg",Movie Music by Stingray
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/cmusic-cme004-dhaka/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/20/43/302143_1753184062028_l_medium.jpg",ZB Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/zbmusic/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/68/64/302149_1764846186158_l_medium.jpg",Stingray The Spa
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ose-122ads-montreal/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/85/6/302150_1764846111591_l_medium.jpg",Stingray Today's K-Pop
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ose-317ads-montreal/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/86/46/302151_1764846014348_l_medium.jpg",Stingray Easy Listening
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ose-137ads-montreal/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/16/34/302705_1756192946433_l_medium.jpg",NH BollyRaga
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/blyrag/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/4/41/302152_1764842215977_l_medium.jpg",Stingray 2000s
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ose-232ads-montreal/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/4/14/304004_1757329284606_l_medium.jpg",Tarang Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tarang_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/40/33/304017_1758262565456_l_medium.jpg",Sana Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/sanaplus/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/83/86/304040_1760343298688_l_medium.jpg",Aaryaa TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/aryatvtamil/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MUSIC" tvg-logo="https://img.media.jio.com/tvpimages/22/50/304041_1760343360584_l_medium.jpg",Ultimate TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/utvtamil/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/24/20/300428_1774376218190_l_medium.jpg",Kochu TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kochu_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/imagespublic/0/10/301164_1643893262460_p_medium.jpg",Nick Jr
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nick_Junior_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/2/1/301508_1790089392993_l_medium.jpg",PowerKids TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Power_Kids_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/imagespublic/60/86/301550_1696234715611_p_medium.jpg",Nick HD+
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nick_HD_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/imagespublic/44/74/301581_1707808057228_p_medium.jpg",Discovery Kids
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryKidsHin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/imagespublic/25/94/301679_1713349268035_p_medium.jpg",Unique Tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Unique_Tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/1/35/302071_1753185242621_l_medium.jpg",Disney
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Disney_Channel_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/86/46/302072_1753187422003_l_medium.jpg",Hungama TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Hungama_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/42/95/302074_1749651921563_p.jpg",Disney Junior
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Disney_Junior_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/49/37/302079_1753198864150_l_medium.jpg",Super Hungama
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Super_Hungama_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/95/12/302145_1753190992618_l_medium.jpg",ZB Cartoon
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/43/6/304034_1777617220424_l_medium.jpg",Epic Kids
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gubbare_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/6/81/304056_1764335713361_l_medium.jpg",Sonic
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/sonic_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/49/16/304063_1764845065643_l_medium.jpg",Discovery Kids Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryKidsKan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/94/85/304080_1768981610985_l_medium.jpg",Green Gold TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/greengold/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/77/20/304139_1774031339760_l_medium.jpg",Nick
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nick_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/25/92/304152_1777553511794_l_medium.jpg",Kushi TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kushi_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/50/19/304154_1777558001428_l_medium.jpg",Chutti TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Chutti_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/42/81/304153_1777557670881_l_medium.jpg",Chintu TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Chintu_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://img.media.jio.com/tvpimages/56/47/304181_1777981439991_l_medium.jpg",ducktv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DuckTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/27/92/300079_1752854541032_l_medium.jpg",Mazhavil Manorama
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mazhavil_Manorama_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/57/85/AakashAath_1574691882294_tv.jpg",Aakash Aath
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aakaash_bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/90/41/DD9chandana(kannada)_1574692236116_tv.jpg",DD9 chandana (kannada)
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD9_chandana_kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/57/80/Nepalone_1574693857085_tv.jpg",Nepal 1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nepal_one_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/52/34/Vanitha_1574692904132_tv.jpg",Vanitha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vanitha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/87/13/PTCPunjabi_1574668647539_tv.jpg",PTC Punjabi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PTC_Punjabi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/27/60/300318_1753870503117_l_medium.jpg",Zee Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/45/13/300327_1753870425423_l_medium.jpg",Anmol TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmol_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/10/93/300323_1768297625116_l_medium.jpg",Zee Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/46/63/300348_1768311189162_l_medium.jpg",Zee Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/85/63/300396_1768460644560_l_medium.jpg",Zee TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/69/27/301093_1635856202146_p_medium.jpg",Punjab Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Punjab_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/68/8/301163_1643893030728_p_medium.jpg",Raj Pariwar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Raj_Pariwar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/81/11/301172_1643920557923_p_medium.jpg",Vissa
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vissa_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/72/61/301174_1643920917040_p_medium.jpg",Colors Bangla HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Bengali_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/44/96/301175_1643921050243_p_medium.jpg",Colors Super
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsSuper_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/56/34/301188_1645595692186_p_medium.jpg",MH1 Dil Se
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MH1_DilSe_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/45/7/301199_1646295176396_p_medium.jpg",Tehzeeb TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tehzeeb_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/82/30/301204_1646815804086_p_medium.jpg",Sidharth TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sidharth_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/19/32/301221_1649943736132_p_medium.jpg",WE TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kairali_WE_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/73/53/301253_1652172776308_p_medium.jpg",Siri Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sirikannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/81/20/301292_1662210522571_p_medium.jpg",Gangaur
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gangaur/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/56/3/301315_1669631867360_p_medium.jpg",Rangamanch
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/rangmanchtv/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/94/34/301318_1670477897907_p_medium.jpg",Bhojpuri Junction
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Bhojpuri_Junction_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/92/59/301327_1674808224109_p_medium.jpg",Punjabi Melodies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Punjabi_Melodies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/57/24/301325_1674217631954_p_medium.jpg",Animax
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Animax/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/2/56/301365_1680015565662_p_medium.jpg",Spondon
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Spondon_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/83/63/301368_1680016108247_p_medium.jpg",Jonack
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jonack_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/9/24/301398_1684507239048_p_medium.jpg",CVR Health
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CVR_Health_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENTERTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/81/25/301461_1754938602474_l_medium.jpg",Sristi TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/sristitv/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/78/85/CVROMSpiritual_1574691689505_tv.jpg",CVR OM Spiritual
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CVR_OM_Spiritual_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/47/40/AradhanaTV_1574690982403_tv.jpg",Aradhana TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aradhana_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/65/85/PeaceofMind_1574668494016_tv.jpg",Peace of Mind
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Peace_of_Mind_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/91/21/SriSankara_1574668949142_tv.jpg",Sri Sankara TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sri_Sankara_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/86/66/ShubhTV_1574668925305_tv.jpg",Shubh TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Shubh_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/57/29/VedicTV_1574692964623_tv.jpg",Vedic
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vedic_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/57/56/TuljaBhavani_1573485435055_tv.jpg",Tulja Bhavani
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tulja_Bhavani_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/tvpimages/4/81/300336_1770285725430_l_medium.jpg",Shiksha TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/26/3/Santvani_1593439984055_tv.jpg",Santvani
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Santvani_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/27/31/SohamTV_1597592648391_tv.jpg",Soham TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Soham_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/82/70/300523_1621491406735_p_medium.jpg",Hare krsna
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Harekrsna_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/16/26/HareKrsnaPravachan_1600933872173_tv.jpg",Hare Krsna Pravachan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Hare_Krsna_Pravachan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/50/53/HareKrsnaMusic_1600933700868_tv.jpg",Hare Krsna Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Hare_Krsna_music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/3/46/HinduDharmam_1602344581177_tv.jpg",Hindu Dharmam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Hindu_Dharmam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/15/13/Subharti_1601634956051_tv.jpg",Subharti TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Subharti_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/18/45/SarvDharamSangam_1602345034027_tv.jpg",Sarv Dharam Sangam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sarv_Dharam_Sangam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/92/11/SriVenkateshwarBhakti_1602345066373_tv.jpg",Sri Venkateshwar Bhakti
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sri_Venkateshwar_Bhakti_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/36/48/PTCSimran_1604380801702_tv.jpg",PTC Simran
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PTC_Simran_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/46/96/LakshyaTV_1604662849676_tv.jpg",Lakshya TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Lakshya_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/44/58/ManavDharam_1609404792715_tv.jpg",Manav Dharam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Manav_Dharam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/60/25/301034_1621489372500_p_medium.jpg",Nimbark TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/nimbarktv/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/18/65/301039_1621851640380_p_medium.jpg",Prati Shirdi Saibaba
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prati_Shirdi_Saibaba_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/73/6/301083_1635517794783_p_medium.jpg",Awakening
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Awakening_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/94/51/301119_1638951610342_p_medium.jpg",Kripa TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kripa_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/97/44/301198_1646294909307_p_medium.jpg",Mercy TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Rujumargam_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/17/86/301202_1646815435711_p_medium.jpg",Sidharth Bhakti
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sidharth_Bhakti_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/21/14/301209_1647496790932_p_medium.jpg",PMC Hindi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PMC_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/15/79/301215_1648278380451_p_medium.jpg",PMC Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PMC_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/tvpimages/61/94/301244_1778999263381_l_medium.jpg",God TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/God_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/63/87/301243_1650271384006_p_medium.jpg",Sharnam TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Lord_Buddha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/61/54/301252_1652172577161_p_medium.jpg",Divya Vani
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Divya_Vani_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/tvpimages/70/62/301255_1754932127628_l_medium.jpg",Aadinath TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aadinath_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/74/25/301267_1656419534544_p_medium.jpg",Darshan 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Darshan_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/77/64/301361_1680015054792_p_medium.jpg",Bhakti TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Bhakti_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/5/15/301373_1681291500409_p_medium.jpg",Divyalok TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Divyalok_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/28/80/301418_1685008291592_p_medium.jpg",Shubhsandesh TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Shubhsandesh_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/50/52/301427_1726983775494_p_medium.jpg",Aastha Gujarati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aastha_Tamil_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/3/78/301424_1685009019104_p_medium.jpg",Calvary TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Calvary_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/17/70/301426_1685009273575_p_medium.jpg",Aastha Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aastha_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/29/73/301430_1685010042834_p_medium.jpg",Prarthana Bhawan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prarthana_Bhawan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DEVOTIONAL" tvg-logo="https://img.media.jio.com/imagespublic/16/54/301428_1685009818354_p_medium.jpg",Aastha Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Aastha_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/56/83/301022_1758604075589_l_medium.jpg",LUXE TV HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Luxe_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/12/70/301051_1625144833632_p_medium.jpg",NDTV GOOD TiMES
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NDTV_Good_Times_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/91/27/301052_1752674989728_l_medium.jpg",History TV18 HD Hindi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/History_18_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/22/77/301205_1646815947468_p_medium.jpg",Food XP
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Food_XP_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/9/84/301242_1650271199040_p_medium.jpg",Ayush TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Ayush_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/23/90/301271_1658483287062_p_medium.jpg",Fashion India
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Fashion_India_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/19/3/301364_1680015419804_p_medium.jpg",Wild Earth
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Wild_Earth_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/87/41/301416_1685007957318_p_medium.jpg",Food Food
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Food_Food_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/60/36/301514_1754938539481_l_medium.jpg",Safari TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Safari_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/43/25/301579_1707144381387_p_medium.jpg",Discovery Channel
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Discovery_Channel_Hindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/79/31/301582_1707144743095_p_medium.jpg",TLC
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TLCHindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/49/89/301580_1707144273649_p_medium.jpg",Animal Planet
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/AnimalPlanetHin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/6/4/301588_1703069226820_p_medium.jpg",Discovery Turbo
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Discovery_Turbo_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/87/13/301612_1769501847666_l_medium.jpg",Zee Zest HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/60/82/301696_1753178032350_l_medium.jpg",ETV Life
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/imagespublic/87/95/301704_1714845105688_p_medium.jpg",FTV HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/FTV_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/11/63/301913_1765885453556_l_medium.jpg",Gusto TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gusto_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/71/82/301915_1736245965114_p_medium.jpg",Krishi Pitaara
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/krishipitara/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/18/25/302075_1753187775176_l_medium.jpg",National Geographic
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/National_Geographic_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/23/80/302076_1753203681380_l_medium.jpg",National Geographic HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/National_Geographic_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/45/25/302089_1753203724962_l_medium.jpg",Nat Geo Wild HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nat_Geo_Wild_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/26/44/302105_1753203522241_l_medium.jpg",Nat Geo Wild
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nat_Geo_Wild_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/91/37/302141_1753187367589_l_medium.jpg",Gujarat Wild TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gujarat_Wild_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/55/83/302148_1753191278210_l_medium.jpg",Gomantak TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gomantak_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/40/40/304037_1760012630526_l_medium.jpg",INTRAVEL
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Intravel/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/18/14/304036_1760012004328_l_medium.jpg",INWILD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/23/59/304049_1761926681440_l_medium.jpg",DocuBay
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DocuBay_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/91/68/304062_1764845049241_l_medium.jpg",Discovery HD Malayalam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryHDMal_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/11/73/304071_1765355349969_l_medium.jpg",TLC HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TLCHDHindi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/67/36/304072_1765355350270_l_medium.jpg",Discovery HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryHDHin_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/59/90/304141_1774534152885_l_medium.jpg",History TV18
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/History_TV18_SD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/41/32/304143_1774982282545_l_medium.jpg",Journy
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/34/1/304177_1777564893276_l_medium.jpg",TV5 Chefs
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/tv5ch/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/78/56/304176_1777564779022_l_medium.jpg",TV5 Voyage
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/tvfvo/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/91/34/304287_1793796501485_l_medium.jpg",Wild Stuff
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/WildStuff/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="INFOTAINMENT" tvg-logo="https://img.media.jio.com/tvpimages/47/56/304288_1793796518805_l_medium.jpg",Globetrotter
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Globetrotter/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/11/30/DDSahayadri_1579505085078_tv.jpg",DD Sahayadri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Sahayadri_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/75/8/DDOriya_1574692335583_tv.jpg",DD Odia
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Oriya_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/74/19/DDSaptagiri_1574693024920_tv.jpg",DD Saptagiri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Saptagiri_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/1/8/DDGirnar_1574692273344_tv.jpg",DD Girnar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Girnar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/34/19/DDPunjabi_1574692387788_tv.jpg",DD Punjabi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Punjabi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/9/75/301057_1626886936791_p_medium.jpg",DD Kashir
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Kashir_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/19/77/301374_1681911077313_p_medium.jpg",DD Uttar Pradesh
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Uttar_Pradesh_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/92/26/301377_1681911815630_p_medium.jpg",DD Urdu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_urdu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/85/81/301376_1681911616718_p_medium.jpg",DD Malayalam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Malayalam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/71/55/301375_1681911451631_p_medium.jpg",DD Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/42/55/301456_1687195133480_p_medium.jpg",DD Arunprabha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Arunprabha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/77/91/301457_1687195314005_p_medium.jpg",DD Gyandarshan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Gyandarshan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/imagespublic/30/61/301458_1687195508537_p_medium.jpg",DD North East
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_North_East_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="DD CHANNELS" tvg-logo="https://img.media.jio.com/tvpimages/11/90/304058_1764702588443_l_medium.jpg",DD Yadagiri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_Yadagiri_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/30/48/KiteVicters_1593440247006_tv.jpg",Kite Victers
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/KITE_Victers_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/92/54/SwayamPrabha01_1602345106398_tv.jpg",Swayam Prabha 01
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_01_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/11/26/SwayamPrabha04_1602345182852_tv.jpg",Swayam Prabha 04
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_04_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/85/80/SwayamPrabha02_1602345131477_tv.jpg",Swayam Prabha 02
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_02_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/48/45/SwayamPrabha03_1602345156467_tv.jpg",Swayam Prabha 03
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_03_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/73/75/SwayamPrabha05_1602345209225_tv.jpg",Swayam Prabha 05
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_05_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/86/73/SwayamPrabha08_1602345287574_tv.jpg",Swayam Prabha 08
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_08_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/26/92/SwayamPrabha06_1602345234375_tv.jpg",Swayam Prabha 06
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_06_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/8/31/SwayamPrabha09_1602345313688_tv.jpg",Swayam Prabha 09
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_09_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/5/22/SwayamPrabha07_1602345260572_tv.jpg",Swayam Prabha 07
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_07_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/24/91/SwayamPrabha11_1602345369437_tv.jpg",Swayam Prabha 11
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_11_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/85/52/SwayamPrabha10_1602345345412_tv.jpg",Swayam Prabha 10
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_10_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/47/35/SwayamPrabha12_1602345394105_tv.jpg",Swayam Prabha 12
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_12_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/96/95/SwayamPrabha15_1602345496473_tv.jpg",Swayam Prabha 15
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_15_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/37/21/SwayamPrabha14_1602345464926_tv.jpg",Swayam Prabha 14
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_14_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/56/82/SwayamPrabha17_1602345550377_tv.jpg",Swayam Prabha 17
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_17_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/35/68/SwayamPrabha16_1602345522181_tv.jpg",Swayam Prabha 16
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_16_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/36/72/VandeGujarat1_1603990272303_tv.jpg",Vande Gujarat 1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/3/29/SwayamPrabha22_1602345754955_tv.jpg",Swayam Prabha 22
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_22_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/37/10/VandeGujarat4_1603990334308_tv.jpg",Vande Gujarat 4
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_4_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/58/74/SwayamPrabha21_1602345727261_tv.jpg",Swayam Prabha 21
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_21_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/45/27/VandeGujarat2_1603990302888_tv.jpg",Vande Gujarat 2
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_2_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/23/64/VandeGujarat3_1603990363727_tv.jpg",Vande Gujarat 3
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_3_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/88/68/VandeGujarat5_1603990395146_tv.jpg",Vande Gujarat 5
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_5_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/61/80/VandeGujarat6_1603990422344_tv.jpg",Vande Gujarat 6
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_6_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/17/17/VandeGujarat7_1603990448882_tv.jpg",Vande Gujarat 7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/91/86/VandeGujarat8_1603990476343_tv.jpg",Vande Gujarat 8
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_8_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/55/21/VandeGujarat9_1603990504387_tv.jpg",Vande Gujarat 9
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_9_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/62/1/VandeGujarat10_1603990531857_tv.jpg",Vande Gujarat 10
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_10_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/12/7/VandeGujarat11_1603990567172_tv.jpg",Vande Gujarat 11
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_11_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/57/91/VandeGujarat13_1603990622917_tv.jpg",Vande Gujarat 13
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_13_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/83/16/VandeGujarat12_1603990593988_tv.jpg",Vande Gujarat 12
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_12_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/42/67/VandeGujarat16_1603990715308_tv.jpg",Vande Gujarat 16
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_16_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/35/73/VandeGujarat15_1603990687701_tv.jpg",Vande Gujarat 15
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_15_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/68/38/VandeGujarat14_1603990653848_tv.jpg",Vande Gujarat 14
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Vande_Gujarat_14_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/74/54/300605_1754305536492_l_medium.jpg",PM e Vidya 12
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_12_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/9/11/300588_1754305435687_l_medium.jpg",PM e Vidya 11
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/evidya_11_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/53/9/301447_1686245261343_p_medium.jpg",Digishala
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Digishala_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/20/16/301661_1710260109566_p_medium.jpg",Swayam Prabha 13
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_13_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/68/72/301662_1710260240265_p_medium.jpg",Swayam Prabha 18
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swayam_Prabha_18_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/imagespublic/50/94/301798_1725609168365_p_medium.jpg",BVG
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/BVG_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/23/37/301810_1756722439388_l_medium.jpg",DD Swayam Prabha 23
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_23_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/43/46/301811_1756722475995_l_medium.jpg",DD Swayam Prabha 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/4/40/301813_1756722547353_l_medium.jpg",DD Swayam Prabha 26
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_26_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/44/83/301816_1756722611726_l_medium.jpg",DD Swayam Prabha 28
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_28_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/23/62/301812_1756722514682_l_medium.jpg",DD Swayam Prabha 25
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_25_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/51/18/301817_1756722971863_l_medium.jpg",DD Swayam Prabha 36
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_36_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="EDUCATION" tvg-logo="https://img.media.jio.com/tvpimages/75/14/301814_1756722584962_l_medium.jpg",DD Swayam Prabha 27
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DD_SWAYAM_PRABHA_27_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/imagespublic/5/94/France24_1574667613571_tv.jpg",France 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/France_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/28/84/300162_1753192146287_l_medium.jpg",Republic TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Republic_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/18/87/300165_1778223847531_l_medium.jpg",TV5 Monde
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV_5_Monde_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/35/90/300205_1774721803007_l_medium.jpg",CNBC TV18 Prime HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNBCTV18Prime_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/51/53/300206_1774721983918_l_medium.jpg",CNBC TV18
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNBCTV18_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/80/76/300278_1772303224125_l_medium.jpg",CNN News18
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNNNEWS18_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/imagespublic/20/94/301026_1619778482426_p_medium.jpg",Hornbill TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Hornbill_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/71/12/301038_1753184286901_l_medium.jpg",India Today
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_Today_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/51/46/301048_1786806731642_l_medium.jpg",NDTV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NDTV_24x7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/imagespublic/19/78/301077_1633589321807_p_medium.jpg",NL TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NL_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/imagespublic/49/93/301085_1635517936763_p_medium.jpg",NHK WORLD-JAPAN
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NHK_World_Japan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/73/88/301148_1753185448195_l_medium.jpg",Times Now World HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Times_Now_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ENGLISH" tvg-logo="https://img.media.jio.com/tvpimages/70/76/301150_1753192933275_l_medium.jpg",Mirror Now
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MirrorNow_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/imagespublic/83/50/HindiKhabar_1574667703717_tv.jpg",Hindi Khabar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Hindi_Khabar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/imagespublic/48/62/300157_1715079761135_p_medium.jpg",MKN News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/MK_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/tvpimages/73/63/300158_1756915072700_l_medium.jpg",News India 24x7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_India_24_X_7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/tvpimages/74/55/300159_1756735322560_l_medium.jpg",Total TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Total_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/imagespublic/62/39/PrimeNews_1574668571014_tv.jpg",Prime News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prime_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/imagespublic/94/48/BansalNews_1574691030260_tv.jpg",Bansal News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Bansal_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="HINDI" tvg-logo="https://img.media.jio.com/tvpimages/60/64/300209_1753196431905_l_medium.jpg",News18 India
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/IBN_7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/81/29/10TV_1574690944807_tv.jpg",10 TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/10_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/51/91/TV5News_1596203334663_tv.jpg",TV5 News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV_5_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/86/54/301138_1753183000909_l_medium.jpg",TV9 Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV9_Telugu_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/30/74/301236_1785421984421_l_medium.jpg",Studio One
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Studio_One_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/36/27/301306_1666889375442_p_medium.jpg",Swatantra News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Swatantra_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/48/34/301363_1680015315998_p_medium.jpg",Prime9 Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prime_9_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/67/8/301476_1688125292412_p_medium.jpg",Studio Yuva
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Studio_Yuva_Alpha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/28/50/301518_1794817969850_l_medium.jpg",Big TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Big_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/42/59/301601_1705345727033_p_medium.jpg",99 TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/99TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/53/9/301630_1707140381047_p_medium.jpg",Mahaa News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mahaa_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/6/95/301673_1754937004727_l_medium.jpg",News 360
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_360_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/95/91/301691_1714399912043_p_medium.jpg",6 TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/6_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/11/27/301699_1753182131157_l_medium.jpg",ETV Telangana
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/86/75/301698_1753182168446_l_medium.jpg",ETV Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/84/81/301697_1753177772624_l_medium.jpg",ETV Andhra Pradesh
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Andhra_pradesh_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/3/29/301700_1753182072619_l_medium.jpg",ETV Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/32/32/301701_1753177987178_l_medium.jpg",ETV HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/73/73/301702_1753182015762_l_medium.jpg",ETV Plus HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Plus_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/5/33/301705_1753199364323_l_medium.jpg",Zee Telugu News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Zee_Telugu_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/imagespublic/60/87/301785_1723205454243_p_medium.jpg",Sai TV Telugu
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sai_TV_Telugu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/26/71/301852_1754936729376_l_medium.jpg",Mahaa Max
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mahaa_Max_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/13/36/301896_1732844127510_p_medium.jpg",Telugu Naaptol
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Telugu_Naaptol_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/77/28/301947_1742459567293_p_medium.jpg",Mahaa Bhakthi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mahaa_Bhakthi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/61/7/301986_1749652711344_p.jpg",Star Maa HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="TELUGU" tvg-logo="https://img.media.jio.com/tvpimages/93/74/302110_1749653064956_p.jpg",Star Maa
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Maa_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/imagespublic/67/11/JeevanTV_1574667899965_tv.jpg",Jeevan TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jeevan_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/47/24/300281_1753197057088_l_medium.jpg",News18 Kerala
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18Kerala_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/imagespublic/18/53/301020_1616755332692_p_medium.jpg",Twenty Four News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Twenty_Four_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/imagespublic/46/11/301225_1649944584327_p_medium.jpg",Media One TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Media_One_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/13/65/301504_1754936286410_l_medium.jpg",Harvest TV 24x7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Harvest_TV_24x7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/imagespublic/35/79/301507_1690884411135_p_medium.jpg",Goodness
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Goodness_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/imagespublic/9/59/301594_1703749912943_p_medium.jpg",Janam TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Janam_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/70/20/301692_1754938155148_l_medium.jpg",Powervision TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Powervision_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/imagespublic/31/84/301776_1722674197825_p_medium.jpg",Reporter TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Reporter_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/32/58/301894_1732843789119_p_medium.jpg",Malyalam Naaptol
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Malyalam_Naaptol_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/25/12/301904_1733834284058_p_medium.jpg",News Malayalam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_Malayalam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/42/10/301975_1753198997038_l_medium.jpg",Asianet HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/23/82/302101_1753203237028_l_medium.jpg",Asianet
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/28/28/302109_1753199067845_l_medium.jpg",Asianet Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/0/52/304160_1777560818833_l_medium.jpg",Sun Surya Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/41/45/304164_1777561222640_l_medium.jpg",Sun Surya Comedy
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_Comedy_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/28/59/304168_1777562015153_l_medium.jpg",Sun Surya HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/79/13/304169_1777562037158_l_medium.jpg",Sun Surya Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/19/21/304191_1778669057884_l_medium.jpg",Sun Surya
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/13/89/304211_1781613012838_l_medium.jpg",Globeon Television
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/GlobeonTelevision_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/57/19/304222_1783175166694_l_medium.jpg",BIGTV 24/7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/BigTV24x7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/9/27/304237_1787033445339_l_medium.jpg",Janapriyam
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Janapriyam_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MALAYALAM" tvg-logo="https://img.media.jio.com/tvpimages/95/38/304266_1790066859918_l_medium.jpg",Malanadu TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Malnadu_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/imagespublic/28/35/NewsFirst_1601634889241_tv.jpg",News First
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_First_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/59/65/301002_1753181927670_l_medium.jpg",R Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/R_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/imagespublic/18/66/301118_1638369317074_p_medium.jpg",Asianet Suvarna News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/85/2/301166_1753197298706_l_medium.jpg",News18 Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/imagespublic/48/92/301228_1649945229560_p_medium.jpg",TV 5 Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV_5_Kannada_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/50/43/301378_1784897676604_l_medium.jpg",Vistara News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/VistaraNews_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/67/90/301389_1789110580944_l_medium.jpg",Zee Kannada News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Zee_Kannada_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/imagespublic/3/46/301395_1684327872188_p_medium.jpg",Power TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Power_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/imagespublic/43/38/301544_1696232890606_p_medium.jpg",Colors Kannada HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Kannada_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/imagespublic/45/49/301794_1725383055743_p_medium.jpg",Bhakthi Siri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/3/83/301945_1742191318712_p_medium.jpg",Namma Bangalore
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/nammatv/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/81/94/301974_1753190228021_l_medium.jpg",Star Suvarna HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/87/78/302080_1753202974043_l_medium.jpg",Star Suvarna
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/15/65/304079_1765621492560_l_medium.jpg",Guarantee News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/GuaranteeNews_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/86/64/304134_1774030502661_l_medium.jpg",Colors Kannada
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Kannada_SD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/86/22/304165_1777561504602_l_medium.jpg",Sun Udaya Comedy
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Udaya_Comedy_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/42/37/304156_1777559707868_l_medium.jpg",Sun Udaya Movies
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Udaya_Movies_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/45/21/304166_1777561632167_l_medium.jpg",Sun Udaya HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Udaya_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/55/20/304167_1777561763422_l_medium.jpg",Sun Udaya Music
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Udaya_Music_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/36/2/304183_1778415315574_l_medium.jpg",NKR TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NKRTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/35/11/304187_1778667682886_l_medium.jpg",Sun Udaya
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Udaya_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/6/65/304230_1786078153646_l_medium.jpg",Sampoorna News 24X7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/SampoornaNews24X7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="KANNADA" tvg-logo="https://img.media.jio.com/tvpimages/54/96/304261_1788960447507_l_medium.jpg",Namma TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/namma_jio/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/11/70/300293_1753197210858_l_medium.jpg",News18 Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/40/38/300517_1741603452800_p_medium.jpg",News live Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Indradhanu_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/24/20/CtvnAkdPlus_1608219102411_tv.jpg",Ctvn Akd Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Ctvn_Akd_Plus_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/89/4/300631_1756120184145_l_medium.jpg",Calcutta News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Calcutta_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/92/58/301124_1761666008515_l_medium.jpg",KTV Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tribe_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/43/95/301139_1753182831500_l_medium.jpg",TV9 Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV9_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/20/79/301235_1650270049451_p_medium.jpg",Kolkata TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Kolkata_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/41/85/301249_1652105365961_p_medium.jpg",Plus Test 1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PlusTest1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/52/81/301298_1664884512669_p_medium.jpg",R Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/RPLUS_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/2/48/301469_1687544015292_p_medium.jpg",U Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/U_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/87/60/301515_1690989528317_p_medium.jpg",R Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/R_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/17/74/301606_1705347997063_p_medium.jpg",NK TV Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NKTV_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/57/92/301650_1709115390436_p_medium.jpg",Maya Tv
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Maya_Tv_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/10/11/301653_1754938474156_l_medium.jpg",Rupashi Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Rupashi_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/50/51/301770_1754935464039_l_medium.jpg",Bangla Bhakti
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Bangla_Bhakti_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/imagespublic/28/33/301777_1722674341078_p_medium.jpg",Rongeen TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Rongeen_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/78/46/302100_1753189579315_l_medium.jpg",Star Jalsha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Jalsha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/36/54/302144_1753183991892_l_medium.jpg",ZB Bhakti
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/zbbhakti/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/15/67/302142_1753187106510_l_medium.jpg",ZB Cinema
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/85/76/302709_1756193096052_l_medium.jpg",STV Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/sailendar/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/68/48/304131_1773919521977_l_medium.jpg",Cine Jomjomat
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Cine_Jomjomat/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/52/24/304136_1774030826957_l_medium.jpg",Colors Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Bangla_SD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/22/75/304162_1777561007540_l_medium.jpg",Sun Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sun_Bangla_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/77/28/304180_1777981191631_l_medium.jpg",R Plus Gold
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/RPlusGold_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/72/94/304206_1780660984201_l_medium.jpg",akhon Kolkata Plus
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/debjit/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/6/46/304219_1783175140674_l_medium.jpg",Onkar News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/onkarnews/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/86/25/304238_1787063110314_l_medium.jpg",Channel Vision
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/channelvision/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BENGALI" tvg-logo="https://img.media.jio.com/tvpimages/9/39/304259_1788776865809_l_medium.jpg",Sonar Bangla
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/sonarbangla/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/32/65/301135_1753182963586_l_medium.jpg",TV9 Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV9_Maharashtra_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/9/84/301342_1753198923876_l_medium.jpg",Zee 24 Taas
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Zee_24_Taas_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/imagespublic/13/16/301513_1690989245238_p_medium.jpg",Jai Maharashtra
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jai_Maharashtra_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/imagespublic/81/19/301546_1696233569377_p_medium.jpg",Colors Marathi HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Marathi_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/imagespublic/26/42/301608_1705348850117_p_medium.jpg",Pudhari News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Pudhari_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/imagespublic/70/29/301629_1707138809741_p_medium.jpg",Lokshahi Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Lokshahi_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/imagespublic/8/42/301789_1723891902194_p_medium.jpg",NDTV Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NDTV_Marathi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/80/61/302090_1753198756962_l_medium.jpg",Star Pravah
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/1/56/302102_1753201904609_l_medium.jpg",Pravah Pictures
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/77/6/304092_1768297803720_l_medium.jpg",Zee Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/6/6/304132_1774030012321_l_medium.jpg",Colors Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/92/35/304159_1777560599854_l_medium.jpg",Sun Marathi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sun_Marathi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/24/33/304199_1780303130279_l_medium.jpg",Anand Wari TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/anandwari/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="MARATHI" tvg-logo="https://img.media.jio.com/tvpimages/89/49/304275_1792073553130_l_medium.jpg",Jallosh
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jallosh_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/83/41/300208_1774722077863_l_medium.jpg",CNBC Bajar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/CNBCBajar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/7/97/301136_1753182897859_l_medium.jpg",TV9 Gujarati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tv_9_Gujarat_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/19/31/301165_1753197269021_l_medium.jpg",News 18 Gujarati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18Gujarati_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/15/81/301216_1720703699423_p_medium.jpg",GUJARAT FIRST 24X7 NEWS
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gujarat_First_24x7_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/62/18/301314_1669631764181_p_medium.jpg",India News Gujarat
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_News_Gujarat_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/35/71/301354_1753198857908_l_medium.jpg",Zee 24 Kalak
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Zee_24_Kalak_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/15/18/301421_1685008660681_p_medium.jpg",Mantavya News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Mantavya_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/62/85/301597_1754938505734_l_medium.jpg",Sadhna Gold
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sadhna_Gold_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/7/70/301684_1713520890586_p_medium.jpg",Valam TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Valam_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/80/27/301741_1718769528382_p_medium.jpg",News Capital
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NewsCapital_Gujarat_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/94/55/301802_1726183138335_p_medium.jpg",Garvi Gujarat Gujarati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Garvi_Gujarat_Gujarati_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/imagespublic/61/46/301876_1729672861352_p_medium.jpg",Sadvidya TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/sadvidya/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/43/69/304022_1759149674158_l_medium.jpg",TV13 Gujarati
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/TV13_Gujarati_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/74/30/304118_1771431597215_l_medium.jpg",Shree Sanatan TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ShreeSanatan_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/41/30/304130_1773413414500_l_medium.jpg",Valam TV Dayro
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ValamTVDayro_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/66/74/304239_1787248464486_l_medium.jpg",News Capital Market
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NewsCapitalMarket_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="GUJARATI" tvg-logo="https://img.media.jio.com/tvpimages/90/14/304236_1786965140740_l_medium.jpg",JOJO TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/jojotv/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/3/73/PTCNews_1574668623958_tv.jpg",PTC News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PTC_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/67/15/301078_1633589573029_p_medium.jpg",STV Haryana News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/STV_Haryana_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/11/18/301313_1669631650630_p_medium.jpg",India News Punjab
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/India_News_Punjab_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/82/39/301347_1753199031739_l_medium.jpg",Zee Punjab Haryana Himachal Pradesh
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Zee_Punjabi_HP_Haryana_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/32/16/301470_1753177437534_l_medium.jpg",ABP Sanjha
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ABP_Sanjha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/58/51/301574_1702385807342_p_medium.jpg",Garv Punjabi Gurbani
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/garvgurbani/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/9/73/301596_1704806949708_p_medium.jpg",WPN World Punjabi News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/WPN_World_Punjabi_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/71/2/301598_1793703309345_l_medium.jpg",Daily Post News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Daily_Post_PHH_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/68/27/301716_1716849738086_p_medium.jpg",Prime Asia HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prime_Asia_HD_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/90/88/301766_1721302986008_p_medium.jpg",Fateh TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Fateh_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/25/18/301861_1729089427514_p_medium.jpg",News State Punjab Haryana Himachal
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News_State_PB_HR_HM_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/8/74/301859_1728640688633_p_medium.jpg",Live India News 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Live_India_News_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/75/4/301868_1729616967116_p_medium.jpg",Sanjha TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Sanjha_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/8/10/301871_1729617825184_p_medium.jpg",Gurkibani
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Gurkebaani_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/imagespublic/9/66/301869_1729617305427_p_medium.jpg",Desi Channel
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Desi_Channel_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/12/79/302064_1753187862304_l_medium.jpg",Rozana Spokesman 24x7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Rozana_Spokesman_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/10/53/304012_1757941517216_l_medium.jpg",Fast1
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Fast1_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/75/74/304046_1761363130496_l_medium.jpg",JUS Punjabi HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/JUS_PUNJABI_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/23/57/304047_1761366125088_l_medium.jpg",JUS One HD
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/JUS_ONE_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/26/30/304086_1767342755978_l_medium.jpg",Punjabi Shorts
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PunjabiShorts_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/88/14/304087_1767343005415_l_medium.jpg",GTC Punjabi
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/GTCPunjabi_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/72/8/304081_1766489587963_l_medium.jpg",Brit Asia
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Brit_Asia_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/54/44/304113_1770101156512_l_medium.jpg",GTC News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/GTCNews_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/58/11/304201_1780309232985_l_medium.jpg",Knock TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/KnockTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/82/37/304214_1782385772656_l_medium.jpg",Knock Bhakti
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/KnockBhakti_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/62/2/304223_1783938423853_l_medium.jpg",Panjab TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PanjabTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/55/28/304245_1787644941103_l_medium.jpg",Divya Bhajan
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/DivyaBhajan_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="PUNJABI" tvg-logo="https://img.media.jio.com/tvpimages/4/90/304246_1787645612007_l_medium.jpg",Pitaara Comedy
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/PitaaraComedy_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/73/74/301006_1754935410116_l_medium.jpg",Badakhabar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Badakhabar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/88/16/301170_1753197774607_l_medium.jpg",News18 Odia
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18odia_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/imagespublic/0/54/301194_1645625398804_p_medium.jpg",Nandighosha TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Nandighosha_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/imagespublic/32/78/301248_1651661491907_p_medium.jpg",Argus News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Argus_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/imagespublic/96/65/301809_1727708174670_p_medium.jpg",Jay Jagannath
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Jay_Jagannath_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/90/89/302097_1753202437913_l_medium.jpg",Star Kiran
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Kiran_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/49/97/304002_1784200419307_l_medium.jpg",OTV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/OTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/91/58/304003_1757328980983_l_medium.jpg",Tarang TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Tarang_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/12/26/304005_1757329449426_l_medium.jpg",Alankar
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Alankar_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/44/18/304008_1757502348641_l_medium.jpg",Prarthana Life
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prarthana_Life_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ODIA" tvg-logo="https://img.media.jio.com/tvpimages/55/17/304224_1784120610960_l_medium.jpg",Focus Plus TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/FocusPlusTV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/tvpimages/60/12/300280_1753196633763_l_medium.jpg",News18 Assam North East
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18AssamNE_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/imagespublic/74/58/Newslive_1600331371695_tv.jpg",Newslive
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Newslive_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/imagespublic/28/20/301028_1619780343228_p_medium.jpg",ND 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ND24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/imagespublic/55/73/301027_1619780001984_p_medium.jpg",NKTV 24X7
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NK_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/imagespublic/27/42/301046_1622637789347_p_medium.jpg",Prag News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Prag_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/imagespublic/19/94/301053_1625659567110_p_medium.jpg",Pratidin Time
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Pratidin_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/tvpimages/69/92/301266_1785483997928_l_medium.jpg",Asom Live 24
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Asom_Live_24_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/imagespublic/90/85/301380_1683101999389_p_medium.jpg",Assam Talks
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Assam_Talks_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="ASSAMESE" tvg-logo="https://img.media.jio.com/tvpimages/91/73/301919_1736492523018_p_medium.jpg",NE News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/NE_News_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="URDU" tvg-logo="https://img.media.jio.com/tvpimages/57/47/301169_1776156365204_l_medium.jpg",News18 Delhi NCR / Jammu / Kashmir
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/News18JKLH_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="URDU" tvg-logo="https://img.media.jio.com/imagespublic/85/54/301196_1646294435206_p_medium.jpg",4 TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/4_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="URDU" tvg-logo="https://img.media.jio.com/tvpimages/15/55/301214_1757489828813_l_medium.jpg",ANN News
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/annnews/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="URDU" tvg-logo="https://img.media.jio.com/imagespublic/19/41/301262_1654508817166_p_medium.jpg",Munsif TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Munsif_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="URDU" tvg-logo="https://img.media.jio.com/tvpimages/19/58/301352_1753199237820_l_medium.jpg",Salaam TV
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Salaam_TV_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="URDU" tvg-logo="https://img.media.jio.com/tvpimages/58/6/304216_1783163830311_l_medium.jpg",ANN Entertainment
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/ANNEntertainment_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BHOJPURI" tvg-logo="https://img.media.jio.com/tvpimages/45/23/301934_1754934074525_l_medium.jpg",Apex Entertainment
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Apex_Entertainment_BTS/WDVLive/index.mpd
+#EXTINF:-1 group-title="BHOJPURI" tvg-logo="https://img.media.jio.com/tvpimages/3/3/302061_1753181728385_l_medium.jpg",Mahua Play
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/mahuaplay/HLSPartner/index.m3u8
+#EXTINF:-1 group-title="BHOJPURI" tvg-logo="https://img.media.jio.com/tvpimages/34/26/304033_1774955463385_l_medium.jpg",EPIC Bhojpuri
+https://nk-jhslive.vercel.app/play?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Filamchi_Bhojpuri_BTS/WDVLive/index.mpd
