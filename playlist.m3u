@@ -1,6 +1,98 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/epg.xml"
-# Playlist Last Updated: 2026-12-22 04:30:04
+# Playlist Last Updated: 2026-12-22 13:02:42
 #EXTINF:-1 group-title="OTT" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/820266481329dbc81c4adb92e839b33c18019c25c7416f324490d7d1e19df14d.jpg",Jailer 2
 https://nk-jhslive.vercel.app/play?url=https://absibd4qaai2aaayl2jjajx63njxd.ta.mid-pop-vod-dash.main.amazon.pv-cdn.net/dm/3$0CiEIAhoFZW5fVVMgJTABUgaAwAKB8AN6A4C4F4IBAQGIAQIYAQ/ww_zaz/e355/6e87/efa5/4462-b392-3cdacded1077/054ae161-8ac6-4d1f-a7b1-493a2e553cbb_corrected.mpd
+#EXTINF:-1 group-title="OTT",Baby and Baby
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/0B338F36-3E5A-4C43-A4DA-06728DB11B05/1744268404317-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Mr Housekeeping
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/49B283E2-29FA-46A9-A2DA-8822C9EDBE22/1742822295398-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",2K Love Story
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/96EE1C18-AAFD-4978-A667-0633E9F11C4B/1741847803603-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",See - Saw Twisted Balance of Life
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/52CE7A3D-9A98-4C98-B852-923EE41DD684/1742298779564-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Neela Nira Sooriyan
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/DB10BE37-18C9-473F-90AB-51F8D89A3D72/1741353501463-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/r5LBqee7.jpg",Kuzhanthaigal Munnetra Kazhagam
+https://nk-jhslive.vercel.app/play?url=https://d2dheru3ra32vv.cloudfront.net/Butwzju827t0GKUR/0ceXF8WyMuw8fSN0/Stereo.m3u8
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/RBGIShB1.jpg",Finder - Project 1
+https://nk-jhslive.vercel.app/play?url=https://d2dheru3ra32vv.cloudfront.net/lCMpFEODN313Lzpz/4ekLdQWHyjRmwYxI/Stereo.m3u8
+#EXTINF:-1 group-title="OTT",Parari
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/83083817-31CD-4DFD-A72F-A826906C69CC/1740650553707-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Operation Raavan
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/8B816CD0-3B40-4B8A-B7F9-49F45CB7C1C9/1740650915703-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Bottle Radha
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/7D0A3983-7FB4-409D-8B04-3FFB0D253E93/1740065349535-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Madraskaaran
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/73183ACE-1352-4EE6-9145-1B55EC40D7CA/1738837858483-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/ixUUUmBn.jpg",Emakku Thozhil Romance
+https://nk-jhslive.vercel.app/play?url=https://d2dheru3ra32vv.cloudfront.net/50IQlCrEKY0Xlm1A/Z7zH2HPyu3A2NgAt/Stereo.m3u8
+#EXTINF:-1 group-title="OTT",The Smile Man
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/A4E4DAAA-923C-4839-836F-FDEBDF5C3396/1737726396211-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Once upon a time in Madras
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/A3A439EF-44D1-4FE9-AAFB-7AD9BEEED7BE/1737530441834-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Family Padam
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/8F35C173-251C-48E6-B839-37549D80C9CE/1736773547600-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Athomugam
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/5A10067B-9835-4835-89AF-C1342FAABAD8/1736752742692-output_cenc_dash.ism/index.mpd?
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/PtdaMUDE.jpg",Aaragan
+https://nk-jhslive.vercel.app/play?url=https://d2dheru3ra32vv.cloudfront.net/HcgDPLNOddSBz82L/c0nz0v2rI2HZHeT9/Stereo.m3u8
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/DizatYKz.jpg",Jolly O Gymkhana
+https://nk-jhslive.vercel.app/play?url=https://d2gb25gcqep0v6.cloudfront.net/EuUi5cpHxhgwDCji/WJVEkEUBzgvHTtNh/Stereo.m3u8
+#EXTINF:-1 group-title="OTT",Andhagan - The Pianist
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/76FB1CC2-73C7-4223-8EC7-77FE31C3FEE1/1739437924296-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",White Rose
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/34D06D1C-AF41-43DE-AF7D-ADCE67B3A713/1735219033945-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/firstshows/content/portrait/movie/images/xhtugl.jpeg",Nirangal Moondru
+https://nk-jhslive.vercel.app/play?url=https://firstshowsvodyupp.akamaized.net/ondemandvideo/21_12_24/nirangal_moondru_fs/2293367/hls/stream.m3u8
+#EXTINF:-1 group-title="OTT",Kalinga
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/839D27DE-D539-4D9B-AC47-3C87A13C09FD/1733989021397-output_cenc_dash.ism/index.mpd
 #EXTINF:-1 group-title="OTT" tvg-logo="https://d2gb25gcqep0v6.cloudfront.net/tentkotta-images/videos/thumbnails/o9wklgPU.jpg",Sir
 https://nk-jhslive.vercel.app/play?url=https://d2dheru3ra32vv.cloudfront.net/I3vCIfKsTs6zrdvc/wufD0QZFEAJu1nPC/Stereo.m3u8
+#EXTINF:-1 group-title="OTT",Deepavali Bonus
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/87AA8CBC-69ED-4444-BA36-3DB2CA121814/1732518725455-output_cenc_dash.ism/index.mpd?
+#EXTINF:-1 group-title="OTT",Rocket Driver
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/7A1E2B82-357B-4970-BF2D-5EB8C2BBA879/1732272428976-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Chennaiyil Vaanam Megamootathudan Kaanapadum
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/D4C1ABE3-ED96-438C-8FC0-AB3289BABBB5/1730096529626-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Uyire
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/DA13F274-B04F-4992-99A7-7F45F04D6BEA/1649734499252-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Mella Thirandhathu Kadhavu
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/DB2EC95E-9914-4B65-901F-47CD2368568E/1649734562967-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Nanban Oruvan Vandha Piragu
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/DD7AE185-F91A-4CBC-B155-A82A538F5C17/1730096511203-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Sivaji
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E1FFF700-C93A-453B-A280-4D2660333A74/1649745894979-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Trigger
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E320EBF0-077B-449C-B4B8-807BFF9584D2/1730096342819-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Server Sundaram
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E75E6D88-9068-466E-9C6E-465BFC52B836/1649734511986-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Uriyadi
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E501C80D-7BED-422D-B973-E5F9A5CB6E3F/1649745893516-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",7G Rainbow Colony
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E862EA44-9D2C-468E-A1FC-68F856F20C0C/1649734516586-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Sethum Aayiram Pon
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E8D725F3-8212-4634-BB2E-3F9B53A96718/1649734491564-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Prasanna Vadanam Tamil
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/E9811B47-9359-4C88-8441-E311BBA757DB/1730806566949-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Maha
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/EA02E5F8-ECEB-48E2-B7F7-27B885FCA945/1730096333539-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Dhool
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/EC16BEE9-6E6E-46BD-86B1-AA98F0C80FF1/1649734518893-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Sigappu Rojakkal
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/ECDD70AC-7980-4191-8331-701623F814AC/1730110061838-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Anjaamai
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/ED0C3F49-0D12-4CD0-B9A5-8190E2F1FC2F/1730120951315-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Laandhar
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/EEB3E601-F59C-41C1-9FCF-DE23D4AA4DD1/1730096525136-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Pogumidam Vegu Thooramillai
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/F0E11EF6-5ACA-4B72-BAB0-7E2B8D9B633C/1730096527722-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Anbe Sivam
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/F3365223-5079-4177-AF73-A543072D1FC0/1649734518085-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Ulagam Sutrum Valiban
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/F78E3D17-4D57-4F1F-9CBA-74DC9AAC9169/1730110060538-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Guna
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/F57252D8-F3CF-4979-AAB6-93289C79C2EC/1730110059935-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Nandha
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/F5DD4606-B535-4655-ACD2-7D18CD7952FF/1730110067848-output_cenc_dash.ism/index.mpd
+#EXTINF:-1 group-title="OTT",Nibunan
+https://nk-jhslive.vercel.app/play?url=https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/F5E13976-E855-41E4-92B9-D4A6CF4AE046/1730110030145-output_cenc_dash.ism/index.mpd
